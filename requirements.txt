@@ -1,0 +1,1 @@
+# No pip dependencies; GTK bindings installed via apt (python3-gi) 
